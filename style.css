@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8f8;
+    color: #333;
+}
+
+header {
+    background: #a31545;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+button {
+    background: #e84373;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c2185b;
+}
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(#0007, #0007),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1600")
+    center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-box input,
+.search-box select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.profiles {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.profiles h2,
+.about h2,
+.contact h2 {
+    color: #a31545;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.profile-card {
+    width: 280px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.profile-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.profile-card h3 {
+    color: #a31545;
+    margin: 12px;
+}
+
+.profile-card p {
+    margin: 8px;
+}
+
+.profile-card button {
+    margin: 10px;
+}
+
+.about,
+.contact {
+    text-align: center;
+    padding: 55px 20px;
+    background: #ffe6ed;
+}
+
+.about p,
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #a31545;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box select {
+        width: 100%;
+    }
+}
+

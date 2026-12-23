@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfect Match - Matrimony</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">❤️ Perfect Match</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profiles">Profiles</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button onclick="showLogin()">Login</button>
+        <button onclick="showRegister()">Register</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Find Your Perfect Life Partner</h1>
+        <p>Start your beautiful journey with your perfect match.</p>
+
+        <div class="search-box">
+            <select id="gender">
+                <option value="">Looking for</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <select id="age">
+                <option value="">Age</option>
+                <option value="18-25">18-25</option>
+                <option value="26-30">26-30</option>
+                <option value="31-35">31-35</option>
+            </select>
+
+            <input type="text" id="city" placeholder="Enter City">
+
+            <button onclick="searchProfiles()">Search</button>
+        </div>
+    </div>
+</section>
+
+<section class="profiles" id="profiles">
+    <h2>Featured Profiles</h2>
+
+    <div class="profile-container" id="profileContainer">
+
+        <div class="profile-card" data-gender="Female" data-age="24" data-city="Mumbai">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500" alt="Profile">
+            <h3>Priya Sharma</h3>
+            <p>Age: 24</p>
+            <p>City: Mumbai</p>
+            <p>Profession: Software Engineer</p>
+            <button onclick="viewProfile('Priya Sharma')">View Profile</button>
+        </div>
+
+        <div class="profile-card" data-gender="Male" data-age="28" data-city="Pune">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500" alt="Profile">
+            <h3>Rahul Patil</h3>
+            <p>Age: 28</p>
+            <p>City: Pune</p>
+            <p>Profession: Doctor</p>
+            <button onclick="viewProfile('Rahul Patil')">View Profile</button>
+        </div>
+
+        <div class="profile-card" data-gender="Female" data-age="26" data-city="Nashik">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500" alt="Profile">
+            <h3>Neha Deshmukh</h3>
+            <p>Age: 26</p>
+            <p>City: Nashik</p>
+            <p>Profession: Teacher</p>
+            <button onclick="viewProfile('Neha Deshmukh')">View Profile</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Perfect Match</h2>
+    <p>We help people find their perfect life partner with trust,
+       happiness and meaningful relationships.</p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@perfectmatch.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 Perfect Match Matrimony. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
